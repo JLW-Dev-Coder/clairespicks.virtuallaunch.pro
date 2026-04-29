@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Solutions | Understanding Your Options</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+    }
+
+    body {
+      background: #0B0F14;
+      color: #FFFFFF;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      line-height: 1.6;
+    }
+
+    .headline {
+      font-family: 'Anton', 'Bebas Neue', sans-serif;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .headline-xl {
+      font-size: clamp(2.5rem, 8vw, 4rem);
+      line-height: 1.1;
+    }
+
+    .headline-lg {
+      font-size: clamp(2rem, 6vw, 3rem);
+      line-height: 1.15;
+    }
+
+    .highlight-yellow {
+      background: #FFD400;
+      color: #0B0F14;
+      padding: 2px 6px;
+      border-radius: 2px;
+      font-weight: 700;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+
+    .section {
+      padding: 6rem 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-sm {
+      padding: 5rem 1.5rem;
+    }
+
+    .section-lg {
+      padding: 8rem 1.5rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 212, 0, 0.2);
+      border-radius: 8px;
+      padding: 2rem;
+      margin: 1.5rem 0;
+    }
+
+    .btn-primary {
+      background: #FFD400;
+      color: #0B0F14;
+      padding: 1rem 2.5rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-primary:hover {
+      background: #FFF500;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(255, 212, 0, 0.3);
+    }
+
+    .btn-block {
+      display: block;
+      width: 100%;
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+
+    .cta-container {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .microcopy {
+      font-size: 0.875rem;
+      color: #B6C2CF;
+      margin-top: 1rem;
+      font-style: italic;
+    }
+
+    .checklist li {
+      padding: 0.75rem 0;
+      padding-left: 2rem;
+      position: relative;
+      font-size: 1rem;
+      color: #B6C2CF;
+      list-style: none;
+    }
+
+    .checklist li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #00C2FF;
+      font-weight: 900;
+      font-size: 1.3rem;
+    }
+
+    footer {
+      background: #050709;
+      border-top: 1px solid rgba(255, 212, 0, 0.1);
+      padding: 2rem 1.5rem;
+      font-size: 0.85rem;
+      color: #B6C2CF;
+    }
+
+    .affiliate-disclosure {
+      background: rgba(255, 212, 0, 0.1);
+      border-left: 3px solid #FFD400;
+      padding: 1rem;
+      border-radius: 4px;
+      font-weight: 600;
+      color: #FFD400;
+      margin-top: 1rem;
+    }
+
+    .stagger-1 { animation-delay: 0.1s; }
+    .stagger-2 { animation-delay: 0.2s; }
+    .stagger-3 { animation-delay: 0.3s; }
+    .stagger-4 { animation-delay: 0.4s; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="w-full h-full overflow-auto bg-gradient-to-b from-[#0B0F14] via-[#0D1218] to-[#0B0F14]">
+   <!-- HERO -->
+   <section class="section section-lg">
+    <div class="space-y-6 text-center">
+     <h1 class="headline headline-xl fade-in text-white">Most People Think They're<br>
+       Prepared… <span class="highlight-yellow">Until Systems Fail</span></h1>
+     <p class="text-xl font-medium text-[#B6C2CF] fade-in" style="animation-delay: 0.2s;">Preparedness isn't about one solution. It's about covering water, power, and protection.</p>
+     <div class="space-y-3 my-6 fade-in" style="animation-delay: 0.3s; max-width: 600px; margin-left: auto; margin-right: auto;">
+      <div class="flex items-center justify-center gap-3">
+       <i data-lucide="droplets" class="w-5 h-5 text-[#00C2FF] flex-shrink-0"></i> <span class="text-[#FFFFFF]">Water runs out</span>
+      </div>
+      <div class="flex items-center justify-center gap-3">
+       <i data-lucide="zap" class="w-5 h-5 text-[#FFD400] flex-shrink-0"></i> <span class="text-[#FFFFFF]">Power goes down</span>
+      </div>
+      <div class="flex items-center justify-center gap-3">
+       <i data-lucide="shield" class="w-5 h-5 text-[#FF6B6B] flex-shrink-0"></i> <span class="text-[#FFFFFF]">Security becomes uncertain</span>
+      </div>
+     </div>
+     <div class="bg-gradient-to-br from-[#00C2FF]/20 to-[#FFD400]/20 rounded-lg p-8 border border-[#00C2FF]/30 my-8 flex items-center justify-center min-h-[200px] fade-in" style="animation-delay: 0.4s;">
+      <div class="text-center">
+       <i data-lucide="shield-alert" class="w-20 h-20 mx-auto text-[#FFD400] mb-4 opacity-60"></i>
+       <p class="text-[#FFD400] font-bold text-lg">Complete Preparedness</p>
+       <p class="text-sm text-[#B6C2CF] mt-2">Water • Power • Protection</p>
+      </div>
+     </div>
+     <div class="cta-container fade-in" style="animation-delay: 0.5s;">
+      <a href="#video-section" class="btn-primary btn-block">Explore Survival Systems →</a>
+      <p class="microcopy">See what people are using</p>
+     </div>
+    </div>
+   </section><!-- VIDEO SECTION (NEW) -->
+   <section class="section section-lg" id="video-section">
+    <h2 class="headline headline-lg text-white mb-12 fade-in text-center">Learn How These <span class="highlight-yellow">Systems Work</span></h2><!-- Video Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto"><!-- Video 1: Water -->
+     <div class="fade-in" style="animation-delay: 0.2s;">
+      <div class="card p-0 overflow-hidden">
+       <div class="bg-gradient-to-br from-[#00C2FF]/30 to-[#00C2FF]/10 aspect-video flex items-center justify-center"><i data-lucide="play-circle" class="w-16 h-16 text-[#00C2FF] opacity-60"></i>
+       </div>
+       <div class="p-4">
+        <p class="text-sm text-[#FFD400] font-bold mb-2">WATER</p>
+        <h3 class="text-lg font-bold text-white mb-2">Water Independence</h3>
+        <p class="text-sm text-[#B6C2CF]">How People Are Producing Their Own Supply</p><a href="#" target="_blank" rel="noopener noreferrer" class="text-[#00C2FF] text-sm font-bold mt-4 inline-flex items-center gap-2 hover:gap-3 transition-all">Watch Video <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+       </div>
+      </div>
+     </div><!-- Video 2: Power -->
+     <div class="fade-in" style="animation-delay: 0.3s;">
+      <div class="card p-0 overflow-hidden">
+       <div class="bg-gradient-to-br from-[#FFD400]/30 to-[#FFD400]/10 aspect-video flex items-center justify-center"><i data-lucide="play-circle" class="w-16 h-16 text-[#FFD400] opacity-60"></i>
+       </div>
+       <div class="p-4">
+        <p class="text-sm text-[#FFD400] font-bold mb-2">POWER</p>
+        <h3 class="text-lg font-bold text-white mb-2">Backup Energy</h3>
+        <p class="text-sm text-[#B6C2CF]">What Happens When the Grid Goes Down</p><a href="#" target="_blank" rel="noopener noreferrer" class="text-[#FFD400] text-sm font-bold mt-4 inline-flex items-center gap-2 hover:gap-3 transition-all">Watch Video <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+       </div>
+      </div>
+     </div><!-- Video 3: Protection -->
+     <div class="fade-in" style="animation-delay: 0.4s;">
+      <div class="card p-0 overflow-hidden">
+       <div class="bg-gradient-to-br from-[#FF6B6B]/30 to-[#FF6B6B]/10 aspect-video flex items-center justify-center"><i data-lucide="play-circle" class="w-16 h-16 text-[#FF6B6B] opacity-60"></i>
+       </div>
+       <div class="p-4">
+        <p class="text-sm text-[#FFD400] font-bold mb-2">PROTECTION</p>
+        <h3 class="text-lg font-bold text-white mb-2">Personal Defense</h3>
+        <p class="text-sm text-[#B6C2CF]">Preparing for the Unexpected</p><a href="#" target="_blank" rel="noopener noreferrer" class="text-[#FF6B6B] text-sm font-bold mt-4 inline-flex items-center gap-2 hover:gap-3 transition-all">Watch Video <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- PROBLEM SECTION -->
+   <section class="section">
+    <h2 class="headline headline-lg text-white mb-8 fade-in text-center">Where Most Plans <span class="highlight-yellow">Fall Short</span></h2>
+    <div class="space-y-4 text-[#B6C2CF] fade-in text-center max-w-2xl mx-auto" style="animation-delay: 0.2s;">
+     <p class="text-lg font-medium">Most plans rely on stored resources. But stored resources run out.</p>
+     <p class="text-base">Real preparedness means having backup systems in place—not just reserves.</p>
+    </div>
+    <div class="card fade-in max-w-2xl mx-auto" style="animation-delay: 0.3s;">
+     <ul class="space-y-3">
+      <li class="flex items-center justify-center gap-3"><i data-lucide="alert-circle" class="w-5 h-5 text-[#FFD400] flex-shrink-0"></i> <span class="text-sm">Most plans rely on stored resources</span></li>
+      <li class="flex items-center justify-center gap-3"><i data-lucide="alert-circle" class="w-5 h-5 text-[#FFD400] flex-shrink-0"></i> <span class="text-sm">Stored resources run out faster than expected</span></li>
+      <li class="flex items-center justify-center gap-3"><i data-lucide="alert-circle" class="w-5 h-5 text-[#FFD400] flex-shrink-0"></i> <span class="text-sm">Backup systems are rarely in place</span></li>
+     </ul>
+    </div>
+   </section><!-- SHIFT SECTION -->
+   <section class="section section-lg">
+    <div class="fade-in text-center max-w-2xl mx-auto">
+     <h2 class="headline headline-lg text-white mb-4">A <span class="highlight-yellow">More Complete Approach</span></h2>
+     <p class="text-[#B6C2CF] mb-6">People are moving toward self-sustaining systems, not just storage. When you have water generation, backup power, and personal security covered, you're not dependent on any single point of failure.</p>
+    </div>
+   </section><!-- PRODUCT GRID -->
+   <section class="section section-lg">
+    <h2 class="headline headline-lg text-white mb-12 fade-in text-center">Three Systems, <span class="highlight-yellow">One Strategy</span></h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto"><!-- Product 1: Water -->
+     <div class="card fade-in" style="animation-delay: 0.1s;">
+      <div class="text-center mb-6">
+       <div class="w-16 h-16 bg-gradient-to-br from-[#00C2FF]/30 to-[#00C2FF]/10 rounded-lg flex items-center justify-center mx-auto mb-4"><i data-lucide="droplets" class="w-8 h-8 text-[#00C2FF]"></i>
+       </div>
+       <p class="text-sm text-[#FFD400] font-bold mb-2">WATER</p>
+       <p class="text-2xl font-bold text-white">SmartWaterBox</p>
+      </div>
+      <p class="text-[#B6C2CF] text-center mb-6">Produces water from air instead of relying on stored supply. Designed for off-grid use and emergency backup.</p><a href="https://9ee16hlq2lj4pr7ncmgpuydual.hop.clickbank.net/?cbpage=6" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block text-sm">View Water System →</a>
+     </div><!-- Product 2: Power -->
+     <div class="card fade-in" style="animation-delay: 0.2s;">
+      <div class="text-center mb-6">
+       <div class="w-16 h-16 bg-gradient-to-br from-[#FFD400]/30 to-[#FFD400]/10 rounded-lg flex items-center justify-center mx-auto mb-4"><i data-lucide="zap" class="w-8 h-8 text-[#FFD400]"></i>
+       </div>
+       <p class="text-sm text-[#FFD400] font-bold mb-2">POWER</p>
+       <p class="text-2xl font-bold text-white">Energy Revolution</p>
+      </div>
+      <p class="text-[#B6C2CF] text-center mb-6">Alternative energy approach for off-grid or backup scenarios. Designed for reliability when the grid fails.</p><a href="https://9ee16hlq2lj4pr7ncmgpuydual.hop.clickbank.net/?cbpage=35" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block text-sm">View Power System →</a>
+     </div><!-- Product 3: Protection -->
+     <div class="card fade-in" style="animation-delay: 0.3s;">
+      <div class="text-center mb-6">
+       <div class="w-16 h-16 bg-gradient-to-br from-[#FF6B6B]/30 to-[#FF6B6B]/10 rounded-lg flex items-center justify-center mx-auto mb-4"><i data-lucide="shield" class="w-8 h-8 text-[#FF6B6B]"></i>
+       </div>
+       <p class="text-sm text-[#FFD400] font-bold mb-2">PROTECTION</p>
+       <p class="text-2xl font-bold text-white">David's Shield</p>
+      </div>
+      <p class="text-[#B6C2CF] text-center mb-6">Personal preparedness and defense strategies. Designed for security in uncertain situations.</p><a href="https://9ee16hlq2lj4pr7ncmgpuydual.hop.clickbank.net/?cbpage=3" target="_blank" rel="noopener noreferrer" class="btn-primary btn-block text-sm">View Protection System →</a>
+     </div>
+    </div>
+   </section><!-- POSITIONING SECTION -->
+   <section class="section section-lg">
+    <h2 class="headline headline-lg text-white mb-6 fade-in text-center">This Isn't About <span class="highlight-yellow">One Product</span></h2>
+    <div class="space-y-4 text-[#B6C2CF] fade-in text-center max-w-2xl mx-auto" style="animation-delay: 0.2s;">
+     <p class="text-lg font-medium">Real preparedness means combining systems:</p>
+     <div class="card mt-6">
+      <ul class="space-y-3">
+       <li class="flex items-center justify-center gap-3"><i data-lucide="check" class="w-5 h-5 text-[#00C2FF] flex-shrink-0"></i> <span class="text-sm"><strong>Water:</strong> Generation instead of just storage</span></li>
+       <li class="flex items-center justify-center gap-3"><i data-lucide="check" class="w-5 h-5 text-[#FFD400] flex-shrink-0"></i> <span class="text-sm"><strong>Power:</strong> Backup energy when systems fail</span></li>
+       <li class="flex items-center justify-center gap-3"><i data-lucide="check" class="w-5 h-5 text-[#FF6B6B] flex-shrink-0"></i> <span class="text-sm"><strong>Protection:</strong> Personal security and defense</span></li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- FINAL CTA -->
+   <section class="section section-lg bg-gradient-to-r from-[#FFD400]/5 via-transparent to-[#00C2FF]/5">
+    <div class="text-center fade-in">
+     <h2 class="headline headline-lg text-white mb-6">If You're Serious About<br>
+       Being Prepared…</h2>
+     <p class="text-[#B6C2CF] mb-8 max-w-2xl mx-auto">Understanding your options isn't about panic. It's about confidence. Explore these systems and decide what works for your situation.</p><a href="#products" class="btn-primary btn-block">Explore All Systems →</a>
+     <p class="microcopy">Free information. No commitment.</p>
+    </div>
+   </section><!-- FOOTER -->
+   <footer class="w-full">
+    <div class="max-w-2xl mx-auto">
+     <div class="affiliate-disclosure fade-in">
+      ⚠️ <strong>Affiliate Disclosure:</strong> This page contains affiliate links. If you purchase through these links, I may earn a commission at no extra cost to you.
+     </div>
+     <div class="mt-8 fade-in" style="animation-delay: 0.2s;">
+      <p class="text-xs leading-relaxed">Informational resource. Availability and performance may vary based on environment and usage. Results depend on conditions and proper use. This page may contain affiliate links.</p>
+      <p class="text-xs mt-6 pt-6 border-t border-[#FFD400]/20">© 2024 Water Solutions Guide. All rights reserved.</p>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f3be3cef7f927cb',t:'MTc3NzQ0MDM2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
